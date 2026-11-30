@@ -1,3 +1,5 @@
+![Deep magenta document page icon with a folded corner, three horizontal bars and a small pink heart](docs/images/banner.png)
+
 # jevplay.games community files
 
 This repository holds the jevplay.games organization profile and the default community health files that every repository in the organization inherits. It is stewarded by CompleteTech LLC.
