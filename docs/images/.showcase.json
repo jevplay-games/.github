@@ -19,6 +19,18 @@
   "visibility": "public"
  },
  "outputs": {
+  "README.md": {
+   "bytes": 3128,
+   "fingerprint": "87d8432468fbc0679c67ffb56cc8242d5e455c2083e9bd4d579797ea5fc605e7",
+   "repository_id": 1399519186,
+   "sha256": "e1bb487220a206cceba201feaa684ad5c9b7e380733e410f0bc45d70b8102ba9",
+   "staged_description": {
+    "live_description_sha256": "bdf8a8ba8c7dcf0191d85ef6d8ba1fe6748d70c00041f2b74f3aa29d8c3fc7d5",
+    "sha256": "b2533969e920fe70cfc599823615365f08dd45bd847347ded2da95e0dd5d5c45",
+    "text": "Organization profile and community health files for jevplay.games."
+   },
+   "tagline_sha256": "2dbdd41127bcae8bfed0cb237c2754d3e7651997e78cd394a3b28c356684cbaf"
+  },
   "banner.png": {
    "bytes": 85326,
    "chips": [
