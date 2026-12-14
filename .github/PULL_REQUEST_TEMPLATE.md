@@ -17,4 +17,4 @@
 - [ ] No credentials, `.env` files or player data are included.
 - [ ] Documentation matches the behavior of the change.
 
-See [CONTRIBUTING.md](https://github.com/jevplays-games/.github/blob/main/CONTRIBUTING.md).
+See [CONTRIBUTING.md](https://github.com/jevplay-games/.github/blob/main/CONTRIBUTING.md).
