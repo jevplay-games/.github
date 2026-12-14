@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jevplays-games/.github/main/profile/assets/banner.png" alt="Pink and ink pixel-window banner: the jevplay.games wordmark beside overlapping retro desktop windows showing a typed tic-tac-toe move, a stepped score chart and Jev, a small boxy robot" width="100%">
+  <img src="https://raw.githubusercontent.com/jevplay-games/.github/main/profile/assets/banner.png" alt="Pink and ink pixel-window banner: the jevplay.games wordmark beside overlapping retro desktop windows showing a typed tic-tac-toe move, a stepped score chart and Jev, a small boxy robot" width="100%">
 </p>
 
 <h1 align="center">jevplay.games</h1>
@@ -13,28 +13,28 @@ Jev is TypeSafe AI's System One model. It answers small structured questions (`C
 Nine browser games at [jevplay.games](https://jevplay.games), each on its own subdomain with a server-side Jev adapter, Discord identity and analytics; plus a Factorio agent and its stream overlay. Each repository states what was and was not exercised when it was packaged.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jevplays-games/.github/main/profile/assets/tile-board.png" alt="Pixel window titled Board Games with a tic-tac-toe grid, two checkers pucks and a box being closed by one highlighted rail" width="160">
-  <img src="https://raw.githubusercontent.com/jevplays-games/.github/main/profile/assets/tile-puzzle.png" alt="Pixel window titled Puzzles with sliding number tiles, a sudoku block with one inverted cell and a small flagged minefield" width="160">
-  <img src="https://raw.githubusercontent.com/jevplays-games/.github/main/profile/assets/tile-factory.png" alt="Pixel window titled Factorio with a conveyor belt, two gears and Jev the robot holding a clipboard" width="160">
-  <img src="https://raw.githubusercontent.com/jevplays-games/.github/main/profile/assets/tile-hub.png" alt="Pixel window titled jevplay.games with Jev the robot's head above a grid of launcher squares, one highlighted" width="160">
+  <img src="https://raw.githubusercontent.com/jevplay-games/.github/main/profile/assets/tile-board.png" alt="Pixel window titled Board Games with a tic-tac-toe grid, two checkers pucks and a box being closed by one highlighted rail" width="160">
+  <img src="https://raw.githubusercontent.com/jevplay-games/.github/main/profile/assets/tile-puzzle.png" alt="Pixel window titled Puzzles with sliding number tiles, a sudoku block with one inverted cell and a small flagged minefield" width="160">
+  <img src="https://raw.githubusercontent.com/jevplay-games/.github/main/profile/assets/tile-factory.png" alt="Pixel window titled Factorio with a conveyor belt, two gears and Jev the robot holding a clipboard" width="160">
+  <img src="https://raw.githubusercontent.com/jevplay-games/.github/main/profile/assets/tile-hub.png" alt="Pixel window titled jevplay.games with Jev the robot's head above a grid of launcher squares, one highlighted" width="160">
 </p>
 
 ## Repositories
 
 | Repository | Summary | License |
 | --- | --- | --- |
-| [`jev-tic-tac-typed`](https://github.com/jevplays-games/jev-tic-tac-toe) | Tic-Tac-Typed against Jev with an authoritative backend, verified leaderboards and exhaustive rules-space analytics | MIT |
-| [`jev-choice-four`](https://github.com/jevplays-games/jev-connect-four) | Choice Four, human vs Jev: four-in-a-row with server-authoritative matches, Discord identity, leaderboards and analytics | MIT |
-| [`jev-typecheckers`](https://github.com/jevplays-games/jev-checkers-analytics) | Typecheckers: American checkers against Jev with inspectable decisions, verified leaderboards and first-party analytics | MIT |
-| [`jev-box-score`](https://github.com/jevplays-games/jev-dots-and-boxes) | Box Score: claim boxes against a server-side Jev opponent, with deterministic replays and exportable analytics | MIT |
-| [`jev-noul-who`](https://github.com/jevplays-games/jev-guess-who) | Noul Who, human vs Jev: a yes/no deduction duel with 24 original portraits, server authority and analytics | MIT |
-| [`jev-typecrack`](https://github.com/jevplays-games/jev-mastermind) | Typecrack, a two-leg code-breaking duel against Jev with server authority, replay verification and deduction analytics | MIT |
-| [`jev-safesweep`](https://github.com/jevplays-games/jev-minesweeper) | SafeSweep: a two-board mine-clearing race against Jev with deterministic replays, verified leaderboards and replay analytics | MIT |
-| [`jev-typedoku`](https://github.com/jevplays-games/jev-sudoku-analytics) | Typedoku: sudoku against Jev on separate boards, with a server-owned race clock and an analytics workbench | MIT |
-| [`jev-slide-score`](https://github.com/jevplays-games/jev-2048-arcade) | Slide Score: two-board 2048 against Jev with matched spawns, verified leaderboards and replay analytics | MIT |
-| [`JevPlay-Games`](https://github.com/jevplays-games/jev-arcade-hub) | Launcher for the nine jevplay.games games, linking each to its own subdomain | None yet (MIT being added) |
-| [`jev-factorio-agent`](https://github.com/jevplays-games/jev-factorio-agent) | Factorio agent in which Jev chooses goals and actions as typed questions while deterministic code owns game rules and actuation | MIT |
-| [`jev-factorio-mission-control`](https://github.com/jevplays-games/jev-factorio-mission-control) | Snapshot of the OBS overlay for the Jev Factorio stream as deployed, traced to its upstream source commit | MIT |
+| [`jev-tic-tac-typed`](https://github.com/jevplay-games/jev-tic-tac-toe) | Tic-Tac-Typed against Jev with an authoritative backend, verified leaderboards and exhaustive rules-space analytics | MIT |
+| [`jev-choice-four`](https://github.com/jevplay-games/jev-connect-four) | Choice Four, human vs Jev: four-in-a-row with server-authoritative matches, Discord identity, leaderboards and analytics | MIT |
+| [`jev-typecheckers`](https://github.com/jevplay-games/jev-checkers-analytics) | Typecheckers: American checkers against Jev with inspectable decisions, verified leaderboards and first-party analytics | MIT |
+| [`jev-box-score`](https://github.com/jevplay-games/jev-dots-and-boxes) | Box Score: claim boxes against a server-side Jev opponent, with deterministic replays and exportable analytics | MIT |
+| [`jev-noul-who`](https://github.com/jevplay-games/jev-guess-who) | Noul Who, human vs Jev: a yes/no deduction duel with 24 original portraits, server authority and analytics | MIT |
+| [`jev-typecrack`](https://github.com/jevplay-games/jev-mastermind) | Typecrack, a two-leg code-breaking duel against Jev with server authority, replay verification and deduction analytics | MIT |
+| [`jev-safesweep`](https://github.com/jevplay-games/jev-minesweeper) | SafeSweep: a two-board mine-clearing race against Jev with deterministic replays, verified leaderboards and replay analytics | MIT |
+| [`jev-typedoku`](https://github.com/jevplay-games/jev-sudoku-analytics) | Typedoku: sudoku against Jev on separate boards, with a server-owned race clock and an analytics workbench | MIT |
+| [`jev-slide-score`](https://github.com/jevplay-games/jev-2048-arcade) | Slide Score: two-board 2048 against Jev with matched spawns, verified leaderboards and replay analytics | MIT |
+| [`JevPlay-Games`](https://github.com/jevplay-games/jev-arcade-hub) | Launcher for the nine jevplay.games games, linking each to its own subdomain | MIT |
+| [`jev-factorio-agent`](https://github.com/jevplay-games/jev-factorio-agent) | Factorio agent in which Jev chooses goals and actions as typed questions while deterministic code owns game rules and actuation | MIT |
+| [`jev-factorio-mission-control`](https://github.com/jevplay-games/jev-factorio-mission-control) | Snapshot of the OBS overlay for the Jev Factorio stream as deployed, traced to its upstream source commit | MIT |
 
 ## Limits
 
@@ -53,7 +53,7 @@ Nine browser games at [jevplay.games](https://jevplay.games), each on its own su
 - `jev-factorio-mission-control`: a snapshot of a live deployment, not an actively developed source tree; code changes happen upstream.
 
 <p align="center">
-<a href="https://github.com/jevplays-games/.github/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/jevplays-games/.github/blob/main/SUPPORT.md">Support</a> · <a href="https://github.com/jevplays-games/.github/blob/main/SECURITY.md">Security</a> · Steward: CompleteTech LLC
+<a href="https://github.com/jevplay-games/.github/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/jevplay-games/.github/blob/main/SUPPORT.md">Support</a> · <a href="https://github.com/jevplay-games/.github/blob/main/SECURITY.md">Security</a> · <a href="mailto:support@jevplay.games">support@jevplay.games</a> · Steward: CompleteTech LLC
 </p>
 
-<p align="center"><sub>An independent project by <a href="https://github.com/jevplays-games">jevplay.games</a> · Steward: CompleteTech LLC<br>Not an official TypeSafe AI publication. The pink, ink and pixel-window styling is a nod to <a href="https://typesafe.ai">typesafe.ai</a>; Jev, System One and TypeSafe are their respective owners' names.</sub></p>
+<p align="center"><sub>An independent project by <a href="https://github.com/jevplay-games">jevplay.games</a> · Steward: CompleteTech LLC<br>Not an official TypeSafe AI publication. The pink, ink and pixel-window styling is a nod to <a href="https://typesafe.ai">typesafe.ai</a>; Jev, System One and TypeSafe are their respective owners' names.</sub></p>
