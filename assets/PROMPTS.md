@@ -2,6 +2,8 @@
 
 ## `assets/icon.png`
 
+Retired on 2026-12-22 and no longer shown anywhere. Its magenta and rounded outline are outside the jevplay.games palette and style.
+
 - README update and image prompt author: Claude Sonnet 5.5
 - Image generation: OpenClaw `image_generate` with `openai/gpt-image-2`
 - Generated: 2026-11-29
@@ -15,4 +17,4 @@ Create one simple square icon on a flat, solid pale pink background, color #FDF2
 
 ## `docs/images/banner.png`
 
-GitHub Showcase 1.0.0 composed the finished image with local profile or repository typography. SHA-256 `1739de8f06e13c370bb660744f87d3409febaf01ebe4e24f5cbf0dd0ef24f484`.
+Drawn on 2026-12-22 by `docs/images/src/render_banner.py` in the jevplay.games pixel-window style, with no image model. Fonts: `profile/assets/src/fonts` (Inter and VT323, SIL OFL 1.1). Robot: copied from `profile/assets/src/banner.html`. It replaces the GitHub Showcase banner built on `assets/icon.png`.

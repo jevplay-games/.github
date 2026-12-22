@@ -12,16 +12,16 @@ body:
     attributes:
       label: Which game or tool?
       options:
-        - Tic-Tac-Typed (jev-tic-tac-typed)
-        - Choice Four (jev-choice-four)
-        - Typecheckers (jev-typecheckers)
-        - Box Score (jev-box-score)
-        - Noul Who (jev-noul-who)
-        - Typecrack (jev-typecrack)
-        - SafeSweep (jev-safesweep)
-        - Typedoku (jev-typedoku)
-        - Slide Score (jev-slide-score)
-        - Hub at jevplay.games (JevPlay-Games)
+        - Tic-Tac-Typed (jev-tic-tac-toe)
+        - Choice Four (jev-connect-four)
+        - Typecheckers (jev-checkers-analytics)
+        - Box Score (jev-dots-and-boxes)
+        - Noul Who (jev-guess-who)
+        - Typecrack (jev-mastermind)
+        - SafeSweep (jev-minesweeper)
+        - Typedoku (jev-sudoku-analytics)
+        - Slide Score (jev-2048-arcade)
+        - Hub at jevplay.games (jev-arcade-hub)
         - Factorio agent (jev-factorio-agent)
         - Mission Control overlay (jev-factorio-mission-control)
         - Other
